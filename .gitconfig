@@ -1,0 +1,10 @@
+[user]
+	name = Smbbol1
+	email = smbbol88@gmail.com
+[credential]
+	helper = store
+[safe]
+	directory = /storage/emulated/0/Download/Nekogram/Base_Github/hola-green-glow-main
+[http]
+	postBuffer = 524288000
+	version = HTTP/1.1
